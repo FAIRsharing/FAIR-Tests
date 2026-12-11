@@ -26,7 +26,7 @@ paths:
             The response is "pass", "fail" or "indeterminate"
 servers:
   - url: "https://fair-tests.fairsharing.org/test"
-  components:
+components:
     schemas:
       schemas:
         type: object
